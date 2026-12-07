@@ -71,6 +71,7 @@ The service installs error reporting, tracing, and structured logging before it 
 |----------|------|---------|-------------|
 | `EDUTAP_ENVIRONMENT` | string | `production` | Label on every error report and every exported span. |
 | `EDUTAP_TELEMETRY_ENABLED` | boolean | `true` | Off switch for tracing, metrics, and log export. |
+| `EDUTAP_EXPORT_LOG_RECORDS` | boolean | `true` | Also sends every structured log line as an OTel log record. Takes effect only with telemetry enabled and `OTEL_EXPORTER_OTLP_ENDPOINT` set. |
 | `EDUTAP_LOG_LEVEL` | string | `INFO` | One of `CRITICAL`, `ERROR`, `WARNING`, `INFO`, `DEBUG`. |
 | `EDUTAP_SENTRY_DSN` | string | *(unset)* | Sentry ingest address. An unset or empty value disables error reporting. |
 | `EDUTAP_RELEASE` | string | *(unset)* | The artefact that is running, normally the image tag. Falls back to the package version. |
