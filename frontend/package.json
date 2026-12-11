@@ -13,7 +13,7 @@
     "axios": "^1.6.8",
     "clsx": "^2.1.0",
     "lodash": "^4.17.21",
-    "preact": "^10.19.6",
+    "preact": "^11.0.0",
     "react-dropzone": "^14.2.3",
     "react-hook-form": "^7.51.3",
     "react-icons": "^5.1.0",
