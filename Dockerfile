@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM python:3.14
+FROM python:3.15
 
 ARG API_HTTP_PORT=${API_HTTP_PORT:-80}
 ENV API_HTTP_PORT=${API_HTTP_PORT:-80}
